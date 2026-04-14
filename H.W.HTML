@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>homework by Jinay</title>
+</head>
+<style>
+    body{
+        background-color: lightblue;
+        PADDING: 20px;
+        border: 10px solid black;
+    }
+
+    .html{
+        background-color:black;
+        border: 2px solid black;
+        padding: 20px;
+        margin: 20px;
+    }
+
+    h2{
+        color: red;
+        text-align: center;
+        text-decoration: underline;
+    }
+
+    .p{
+
+        color: green;
+        text-align: center;
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        hover{
+            color: red;
+            scale: (1.5);
+        }
+    }
+   
+   h5{
+        color: blue;
+        text-align: center;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        text-decoration: underline;
+   }
+    </style>
+<body>
+    <h2>Asynchronous functions in JS</h2>
+    <h5>Outline:</h5>
+    <p>In this project, you will be creating a function which is dependent on an asynchronous function’s result and handle this by using async and await in JS.</p><br><hr>
+    <h2>Async / await in JS lets strat by seeeing an example in math</h2>
+    <P>the question is 60*50</P>
+    <p>ANSWER: <span id="result"></span></p>
+    <p id ="result"></p>
+    <script>
+        async function multiply(a,b){
+            let product = await a*b;
+            return (product);
+        }   
+        function display(lot){
+            document.getElementById("result").innerHTML = lot;
+        }
+
+        multiply(60,50).then(display);
+        
+    </script>
+    <hr><br>
+    <h2>the backend part which help us to find the equation is:</h2>
+    <p>   async function multiply(a,b){<br>
+            let product = await a*b;<br>
+            return (product);<br>
+        }   <br>
+        function display(lot){<br>
+            document.getElementById("result").innerHTML = lot;<br>
+        }<br>
+
+        multiply(60,50).then(display);<br><hr></p>
+</body>
+</html>
